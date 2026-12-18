@@ -1,0 +1,17 @@
+{
+  "name": "fnb-tour-costing-itinerary-builder",
+  "displayName": "Thiết kế lịch trình Tour và bảng tính giá thành đoàn du lịch (Tour Costing)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/fnb-tour-costing-itinerary-builder",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Thiết kế lịch trình Tour và bảng tính giá thành đoàn du lịch (Tour Costing) - Xây dựng lịch trình tour du lịch khoa học, hợp lý về cung đường và thời gian | AI Skill F&B & Lưu trú",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill fnb-tour-costing-itinerary-builder cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho fnb-tour-costing-itinerary-builder"
+  ]
+}
